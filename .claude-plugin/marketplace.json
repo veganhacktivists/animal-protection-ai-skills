@@ -88,7 +88,7 @@
     },
     {
       "name": "decision-frameworks",
-      "description": "Runs one of your decisions through seven decision-making frameworks, from a pre-mortem to forecasting the odds, then sums up where they agree, where they conflict and the next cheap test",
+      "description": "Runs one of your decisions through nine decision-making frameworks, from a pre-mortem to the counterfactual and forecasting the odds, then sums up where they agree, where they conflict and the next cheap test",
       "source": "./",
       "strict": false,
       "skills": ["./skills/decision-frameworks"]

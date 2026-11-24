@@ -1,7 +1,7 @@
 ---
 name: decision-frameworks
 description: >-
-  Takes one real decision a leader faces and runs it through seven decision-making frameworks: a pre-mortem, a "what am I missing?" check, prioritisation, the Pareto (80/20) principle, a bias check based on Daniel Kahneman's Thinking, Fast and Slow, forecasting the odds in the style of Philip Tetlock's Superforecasting, and Chip and Dan Heath's WRAP method. Then gives a one-screen summary of where the frameworks agree, where they conflict, what would change the answer and the next cheap test. The leader can run all seven or pick a few. Use when someone says "stress-test this decision", "help me decide between X and Y", "should we do X?", "run the decision frameworks on this", "pre-mortem this plan", "what am I missing?", "poke holes in my strategy", "red-team this", "apply WRAP to this", or "what are the odds this works?". Not for scoping a research project, or for building a reusable persona of an expert or stakeholder.
+  Takes one real decision a leader faces and runs it through nine decision-making frameworks: a pre-mortem, a "what am I missing?" check, scale, neglectedness and tractability (the effective altruism test), the counterfactual (what would happen anyway), prioritisation, the Pareto (80/20) principle, a bias check from Kahneman's Thinking, Fast and Slow, forecasting the odds as in Tetlock's Superforecasting, and the Heath brothers' WRAP method. Then gives a one-screen summary of where the frameworks agree, where they conflict, what would change the answer and the next cheap test. The leader can run all nine or pick a few. Use when someone says "stress-test this decision", "help me decide between X and Y", "should we do X?", "run the decision frameworks on this", "pre-mortem this plan", "what am I missing?", "poke holes in my strategy", "what's the counterfactual?", "apply WRAP to this", or "what are the odds this works?". Not for scoping a research project, or for building a persona of an expert or stakeholder.
 license: MIT
 metadata:
   version: "1.0.0"
@@ -13,9 +13,9 @@ metadata:
 
 # Decision frameworks
 
-A leader brings you one real decision. You run it through up to seven well-known decision-making frameworks, each in its own short section, then pull them together in a one-screen summary. The point is to show the leader what they haven't seen yet, so they make a better call. The leader makes the decision, not you.
+A leader brings you one real decision. You run it through up to nine well-known decision-making frameworks, each in its own short section, then pull them together in a one-screen summary. The point is to show the leader what they haven't seen yet, so they make a better call. The leader makes the decision, not you.
 
-The frameworks come from the Week 3 homework of the [Amplify for Animals](https://veganhacktivists.org/amplify) course on AI for Strategic Decision Making (Vegan Hacktivists, 2026).
+Most of the frameworks come from the Week 3 homework of the [Amplify for Animals](https://veganhacktivists.org/amplify) course on AI for Strategic Decision Making (Vegan Hacktivists, 2026). The scale, neglectedness and tractability test and the counterfactual come from effective altruism.
 
 ## Requirements
 
@@ -67,7 +67,7 @@ Then send one message with three parts:
 2. **Questions** (Q1, Q2 and so on) for whatever is missing, no more than six, each with the assumption you will use if they don't answer (A1, A2 and so on).
 3. **The frameworks you plan to run**, by name, and one line on any you would skip and why. For example, skip prioritisation when nothing competes for the same time, and skip forecasting when nothing important is uncertain.
 
-The seven frameworks are: pre-mortem, what am I missing?, prioritisation, Pareto (80/20), bias check, forecasting the odds, and WRAP. If the leader has already named which ones to run, or said "all", run those and leave out part 3.
+The nine frameworks are: pre-mortem, what am I missing?, scale, neglectedness and tractability, the counterfactual, prioritisation, Pareto (80/20), bias check, forecasting the odds, and WRAP. If the leader has already named which ones to run, or said "all", run those and leave out part 3.
 
 Wait for one reply. If the leader says "just run it", or has already said so, skip the wait: go on with your assumptions and the frameworks they asked for, or your plan if they didn't say.
 
@@ -102,6 +102,27 @@ Look for these, and report only what you actually find:
 - what a smart person who disagrees would say
 
 If there is a recent meeting transcript about the decision, check it for points someone raised that were dropped.
+
+### Scale, neglectedness and tractability
+
+Effective altruism groups such as 80,000 Hours and Open Philanthropy compare where to spend effort on three things. Score each option from 1 to 5 on each, with a one-line reason:
+
+- **Scale:** how much good it does if it succeeds. For animal protection work, count how many animals it affects and how much their lives change. Give rough numbers where you can, and mark them as estimates.
+- **Neglectedness:** how few people and how little money already go into this problem. Extra effort usually goes further where few others are working.
+- **Tractability:** how much progress the leader's effort can realistically make. Look at their track record, whether similar efforts have worked elsewhere, and whether there is a clear route to a win.
+
+The three multiply, so an option that scores very low on any one of them is weak, however well it does on the other two. Say which option comes out ahead, and which single score is the shakiest, because that is where a wrong guess would change the result.
+
+### The counterfactual
+
+The good an option does is the difference it makes compared with what would have happened anyway. For each main option, ask:
+
+- **Would it happen without them?** Is another group already working on it and likely to win it? Is the trend going that way regardless? If so, their effort adds only the part that wouldn't have happened, or makes it happen sooner.
+- **What would the same time and money do otherwise?** The real cost of an option is the best alternative it pushes out, not its price.
+- **Could someone else do it as well?** If a partner organisation is better placed, supporting them may do more good than doing it themselves.
+- **Does it pull in or push out other resources?** For example, a funder might give for this but not for anything else, or the work might take attention away from a partner's campaign.
+
+Keep this to the leader's own contribution. How crowded the problem is overall belongs under neglectedness. End with how much of each option's expected result is really down to the leader's organisation, as a rough share, marked as an estimate.
 
 ### Prioritisation
 

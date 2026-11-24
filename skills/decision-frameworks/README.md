@@ -1,8 +1,8 @@
 # Setting up decision-frameworks
 
-Bring your AI one real decision, and this skill runs it through up to seven decision-making frameworks: a pre-mortem, a "what am I missing?" check, prioritisation, the 80/20 rule, a bias check, forecasting the odds and the Heath brothers' WRAP method. It finishes with a one-screen summary of where the frameworks agree, where they conflict, what would change the answer and a cheap next step to test it. You make the final call.
+Bring your AI one real decision, and this skill runs it through up to nine decision-making frameworks: a pre-mortem, a "what am I missing?" check, the effective altruism test of scale, neglectedness and tractability, the counterfactual (what would happen anyway), prioritisation, the 80/20 rule, a bias check, forecasting the odds and the Heath brothers' WRAP method. It finishes with a one-screen summary of where the frameworks agree, where they conflict, what would change the answer and a cheap next step to test it. You make the final call.
 
-It comes from the Week 3 homework of the Amplify for Animals course on AI for Strategic Decision Making.
+Most of the frameworks come from the Week 3 homework of the Amplify for Animals course on AI for Strategic Decision Making.
 
 ## What you need first
 
