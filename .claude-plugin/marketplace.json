@@ -87,6 +87,13 @@
       "skills": ["./skills/share-automation"]
     },
     {
+      "name": "decision-frameworks",
+      "description": "Runs one of your decisions through seven decision-making frameworks, from a pre-mortem to forecasting the odds, then sums up where they agree, where they conflict and the next cheap test",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/decision-frameworks"]
+    },
+    {
       "name": "all-skills",
       "description": "Every installable skill in the Animal Protection Skills repo in one install",
       "source": "./",
@@ -102,7 +109,8 @@
         "./skills/meeting-wisdom-bank",
         "./skills/vh-ai-resources",
         "./skills/uk-legal-sources",
-        "./skills/share-automation"
+        "./skills/share-automation",
+        "./skills/decision-frameworks"
       ]
     }
   ]

@@ -54,6 +54,19 @@
       "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/tree/main/skills/catch-up"
     },
     {
+      "name": "decision-frameworks",
+      "description": "Takes one real decision a leader faces and runs it through seven decision-making frameworks: a pre-mortem, a \"what am I missing?\" check, prioritisation, the Pareto (80/20) principle, a bias check based on Daniel Kahneman's Thinking, Fast and Slow, forecasting the odds in the style of Philip Tetlock's Superforecasting, and Chip and Dan Heath's WRAP method. Then gives a one-screen summary of where the frameworks agree, where they conflict, what would change the answer and the next cheap test. The leader can run all seven or pick a few. Use when someone says \"stress-test this decision\", \"help me decide between X and Y\", \"should we do X?\", \"run the decision frameworks on this\", \"pre-mortem this plan\", \"what am I missing?\", \"poke holes in my strategy\", \"red-team this\", \"apply WRAP to this\", or \"what are the odds this works?\". Not for scoping a research project, or for building a reusable persona of an expert or stakeholder.",
+      "version": "1.0.0",
+      "author": "Richie (Thomas Manandhar-Richardson)",
+      "author_org": "Vegan Hacktivists",
+      "last_verified": "2026-11-24",
+      "verified_on": "Claude Code",
+      "compatibility": "",
+      "requirements": "None. Works with the agent alone.",
+      "path": "skills/decision-frameworks",
+      "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/tree/main/skills/decision-frameworks"
+    },
+    {
       "name": "graph-advisor",
       "description": "Critiques data visualisations and suggests improvements to communicate their goal clearly and engagingly. Use this skill whenever the user shares a chart, graph, or visualisation and asks for feedback, a review, editing notes, or critique, even if they just paste an image and say \"what do you think?\", \"how is this?\", or \"any improvements?\". Also trigger for requests like \"critique this graph\", \"review this chart\", \"is this viz any good\", \"graph feedback\", \"make this chart better\", or \"/graph-advisor\". If the user uploads a chart image with minimal framing, default to using this skill rather than just describing the graph. Do NOT rewrite or regenerate the graph unless the user explicitly asks; give structured bullet-point critique only.",
       "version": "1.0.0",

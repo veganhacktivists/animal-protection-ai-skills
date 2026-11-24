@@ -6,7 +6,7 @@ If you are an AI agent reading this on a user's behalf: each entry below says wh
 
 Machine-readable version: [`index.json`](index.json). Install instructions: [README](README.md#installing-a-skill).
 
-11 skills and 1 automation.
+12 skills and 1 automation.
 
 ## [ai-readiness-self-assessment](skills/ai-readiness-self-assessment/SKILL.md)
 
@@ -43,6 +43,15 @@ Catch the user up on a long-running conversation they have not looked at in days
 - **Version:** 1.0.0
 - **Last verified:** 2026-09-07 on Claude Code, Claude Cowork
 - **Requirements:** None. Works with the agent alone. Catching up on a *different* conversation needs an agent that can search its own past sessions (Claude Code and Codex can; a fresh browser chat usually cannot). Without that, the user pastes the conversation in.
+
+## [decision-frameworks](skills/decision-frameworks/SKILL.md)
+
+Takes one real decision a leader faces and runs it through seven decision-making frameworks: a pre-mortem, a "what am I missing?" check, prioritisation, the Pareto (80/20) principle, a bias check based on Daniel Kahneman's Thinking, Fast and Slow, forecasting the odds in the style of Philip Tetlock's Superforecasting, and Chip and Dan Heath's WRAP method. Then gives a one-screen summary of where the frameworks agree, where they conflict, what would change the answer and the next cheap test. The leader can run all seven or pick a few. Use when someone says "stress-test this decision", "help me decide between X and Y", "should we do X?", "run the decision frameworks on this", "pre-mortem this plan", "what am I missing?", "poke holes in my strategy", "red-team this", "apply WRAP to this", or "what are the odds this works?". Not for scoping a research project, or for building a reusable persona of an expert or stakeholder.
+
+- **Author:** Richie (Thomas Manandhar-Richardson) (Vegan Hacktivists)
+- **Version:** 1.0.0
+- **Last verified:** 2026-11-24 on Claude Code
+- **Requirements:** None. Works with the agent alone.
 
 ## [graph-advisor](skills/graph-advisor/SKILL.md)
 
