@@ -134,7 +134,7 @@
     {
       "name": "vh-ai-resources",
       "description": "Finds resources in the Vegan Hacktivists (VH) AI Resource Library that help with what I'm working on: how-tos, prompts, case studies, guides, trainings, tool overviews and FAQs about using AI in animal protection work. Searches the free public library at resources.veganhacktivists.org, opens the best matches, and says in a sentence or two how each one helps. Use when someone says \"find VH resources on X\", \"does Vegan Hacktivists have anything on...\", \"is there a VH guide or prompt for...\", \"what does the VH library say about...\", \"find me AI resources for my grant report\", or asks how an animal protection group can use AI for a task where a VH resource might help. Not for general web research, or for finding resources from other organisations.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Richie (Thomas Manandhar-Richardson)",
       "author_org": "Vegan Hacktivists",
       "last_verified": "2026-11-08",
