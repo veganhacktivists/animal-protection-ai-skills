@@ -6,7 +6,7 @@ You can also set up an optional weekly email: a scheduled task that looks back o
 
 ## What you need first
 
-- **An AI agent that can open web pages or search the web.** Most can. If yours has a web search or web access setting, make sure it is on.
+- **An AI agent that can open web pages or search the web.** Most can. If yours has a web search or web access setting, make sure it is on. Some page-reading tools only hand back a summary of each page. An agent that can also run commands or download files reads whole pages and can search inside them, so its picks rest on more text.
 - Nothing else. Searching the library needs no account, key or connector.
 
 ## Installing it
