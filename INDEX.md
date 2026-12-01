@@ -101,11 +101,11 @@ Find and quote UK legal, legislative and policy sources by the route that actual
 
 ## [vh-ai-resources](skills/vh-ai-resources/SKILL.md)
 
-Finds resources in the Vegan Hacktivists (VH) AI Resource Library that help with what I'm working on: how-tos, prompts, case studies, guides, trainings, tool overviews and FAQs about using AI in animal protection work. Searches the free public library at resources.veganhacktivists.org, opens the best matches, and says in a sentence or two how each one helps. Use when someone says "find VH resources on X", "does Vegan Hacktivists have anything on...", "is there a VH guide or prompt for...", "what does the VH library say about...", "find me AI resources for my grant report", or asks how an animal protection group can use AI for a task where a VH resource might help. Not for general web research, or for finding resources from other organisations.
+Finds resources in the Vegan Hacktivists (VH) AI Resource Library that help with what I'm working on: how-tos, prompts, case studies, guides, recorded Amplify for Animals training sessions, tool overviews and FAQs about using AI in animal protection work. Searches the free public library at resources.veganhacktivists.org, opens the best matches, and says in a sentence or two how each one helps. Use when someone says "find VH resources on X", "does Vegan Hacktivists have anything on...", "is there a VH guide or prompt for...", "is there an Amplify session on...", "what does the VH library say about...", "find me AI resources for my grant report", or asks how an animal protection group can use AI for a task where a VH resource might help. Not for general web research, or for finding resources from other organisations.
 
 - **Author:** Richie (Thomas Manandhar-Richardson) (Vegan Hacktivists)
-- **Version:** 1.1.0
-- **Last verified:** 2026-11-29 on Claude Code
+- **Version:** 1.2.0
+- **Last verified:** 2026-11-30 on Claude Code
 - **Requirements:** - **Web access.** The agent must be able to open a web page, or at least search the web. Most agents can. If yours has a web search or web access setting, it needs to be on. An agent that can also run commands or download files reads whole pages and can search inside them, so its picks rest on more text. - **Nothing else.** No account, key or connector.
 
 ## Automations
