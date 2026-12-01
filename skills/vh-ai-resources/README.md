@@ -1,6 +1,6 @@
 # Setting up vh-ai-resources
 
-This skill lets your AI agent search the free [Vegan Hacktivists AI Resource Library](https://resources.veganhacktivists.org) for you. Ask it something like "Does VH have anything on writing an AI policy?" It reads the library, opens the best matches, and tells you which few will help with what you're doing, and why. The library has how-tos, prompts, case studies, guides, trainings, tool overviews and FAQs for people doing animal protection work.
+This skill lets your AI agent search the free [Vegan Hacktivists AI Resource Library](https://resources.veganhacktivists.org) for you. Ask it something like "Does VH have anything on writing an AI policy?" It reads the library, opens the best matches, and tells you which few will help with what you're doing, and why. The library has how-tos, prompts, case studies, guides, trainings, tool overviews and FAQs for people doing animal protection work. The trainings include the sessions of VH's Amplify for Animals courses. When a session teaches what you need, the skill points you to its page and tells you how to sign up for Amplify to watch the recording.
 
 You can also set up an optional weekly email: a scheduled task that looks back over your chats, uses this skill to find resources that fit what you worked on, and emails them to you. It needs more from your AI agent. See "Optional: a weekly email of resources" below.
 
@@ -23,6 +23,8 @@ If your AI tool can't install skills, paste the contents of `SKILL.md` at the st
 Ask your agent: "Find VH resources that would help me write a grant proposal."
 
 A good result names two to five resources from resources.veganhacktivists.org. Each has a working link and a sentence on how it helps with a grant proposal, and the library's grant proposal prompt is one of them. If the agent says it can't open web pages, check its web search or web access setting.
+
+Then ask: "Is there anything on building an automation that sorts our inbox?" A good result includes the Amplify session "Week 3: Build an email triage agent" and ends by saying the recordings are for Amplify participants, with the sign-up link https://veganhacktivists.org/amplify.
 
 ## Optional: a weekly email of resources
 
