@@ -229,7 +229,11 @@ Housekeeping:
 
 ## Updating an existing skill
 
-Open a pull request against the skill folder. Bump `version` and update `last-verified`. Say in the pull request what changed and why. If what the skill needs, or how to set it up, has changed, update its README too. The original author stays in `metadata.author`; add yourself to a `## Contributors` section at the bottom of the body if you want credit for the change.
+If you wrote a skill and want to change it, you can either open a pull request yourself or email hello@veganhacktivists.org saying what you want changed. If you email, we will make the change for you.
+
+If we find out that a change in AI tools has broken a skill, we will get in touch with its author and work with them to update it.
+
+To open the pull request yourself: open it against the skill folder. Bump `version` and update `last-verified`. Say in the pull request what changed and why. If what the skill needs, or how to set it up, has changed, update its README too. The original author stays in `metadata.author`; add yourself to a `## Contributors` section at the bottom of the body if you want credit for the change.
 
 ## Reporting a problem with a skill
 
