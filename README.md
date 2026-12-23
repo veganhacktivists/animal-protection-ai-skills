@@ -104,6 +104,15 @@ What we check for is written down in [CONTRIBUTING.md](CONTRIBUTING.md#review-ch
 
 We still recommend you read a skill, or have your agent summarise it for you, before installing it. Trust, then check.
 
+## Who reviews, publishes and maintains skills
+
+The Vegan Hacktivists AI Services team looks after everything in this repo.
+
+- **Reviewing.** A member of our team reviews every skill and automation submitted, by hand, before it goes in. What we check for is in [CONTRIBUTING.md](CONTRIBUTING.md#review-checklist).
+- **Publishing.** We handle publishing. Authors don't need to do anything once their submission is approved.
+- **Keeping skills working.** AI tools change quickly, and a change can break a skill. If we find out that one has, we work with the skill's author to update it.
+- **Changes from the author.** If you wrote a skill and want to change it, open a pull request against this repo, or email hello@veganhacktivists.org and we will make the change for you. See [Updating an existing skill](CONTRIBUTING.md#updating-an-existing-skill).
+
 ## Versions and dates
 
 Each `SKILL.md` carries a `version` and a `last-verified` date in its frontmatter. The version changes when the skill changes. The date is the last time one of us ran the skill and confirmed it still works. Repo releases are tagged so you can install from a known point.
