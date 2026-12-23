@@ -40,7 +40,7 @@ If your automation would help other people in the movement, you can submit the s
 
 ## For AI agents installing this skill
 
-1. Read `SKILL.md` and every other file in this folder, including `references/setup-prompt-template.md`. Tell the user in two or three sentences what the skill will do.
+1. Read `SKILL.md` and every other file in this folder, including both files in `references/`. Tell the user in two or three sentences what the skill will do.
 2. Check "What you need first" against what you can see: whether you can list the user's scheduled tasks or automations and their past runs, save files, and hand work to a helper agent. Tell the user what you found. If you can't see their automations, tell them they can paste one in when they use the skill. There is nothing to connect.
 3. Install the whole folder, not only `SKILL.md`, in your skills location. The skill needs `references/` to work. If you aren't sure how to download the folder or where your skills location is, follow https://raw.githubusercontent.com/veganhacktivists/animal-protection-ai-skills/main/FOR-AI-AGENTS.md. If the user asked for changes, install the changed copy and tell them what you changed.
 4. Do not change anything outside your skills location. The skill needs no settings.

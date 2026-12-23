@@ -4,7 +4,7 @@ description: >-
   Packages one of the user's automations (a scheduled task, routine or recurring prompt in Claude Cowork, Claude Code, OpenAI Codex, ChatGPT or another AI tool, or one they paste in) into a single setup prompt that someone else pastes into their own AI. That AI checks what it can do, asks which tool they use for each job (which CRM, task manager, email, notes app and so on), suggests another connector or a workaround where it can't reach one, and sets up their own version on a schedule after a trial run that changes nothing. Use whenever someone says "share this automation", "package up my X automation", "make a setup prompt for X", "send my X automation to a colleague / friend / partner organisation", "turn this scheduled task into something someone else can use", "how would someone else set up my X", or names one of their automations and wants another person or organisation to have it. Not for writing a blog post about an automation, and not for building a new automation for the user themselves.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: Richie (Thomas Manandhar-Richardson)
   author-org: Vegan Hacktivists
   last-verified: "2026-11-15"
@@ -32,7 +32,7 @@ None. Works with the agent alone: the user can paste the automation in. It works
 
 The user names it loosely ("the weekly meetings review", "the downloads renamer"). Find it:
 
-- If you can list the user's scheduled tasks, automations or routines, do so, and match their words against names, titles and descriptions. Check every kind you can reach: for example scheduled tasks in this app, routines that run in the cloud, and automations from another AI app whose files you can read on this computer. Say in the report which kinds you couldn't check.
+- If you can list the user's scheduled tasks, automations or routines, do so, and match their words against names, titles and descriptions. Check every kind you can reach: for example scheduled tasks in this app, routines that run in the cloud, and automations from another AI app whose files you can read on this computer. Say in the report which kinds you couldn't check. If you can read files on the user's computer, `references/where-automations-live.md` lists where the common apps keep them.
 - If you can't list them, or can't find a match, ask the user to paste the automation's instructions and tell you how often it runs.
 - If the user pastes an automation in (say a ChatGPT task, or a colleague's prompt), work from what they pasted, with no need to search as well, and ask about anything it leaves out.
 
